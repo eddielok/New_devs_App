@@ -1,0 +1,317 @@
+[
+  {
+    "id": "rev-1-1",
+    "propertyId": "prop-1",
+    "status": "published",
+    "type": "guest-to-host",
+    "rating": 9.5,
+    "publicReview": "Absolutely stunning place with an amazing view! Very clean and peaceful.",
+    "reviewCategory": [
+      {
+        "category": "cleanliness",
+        "rating": 10
+      },
+      {
+        "category": "communication",
+        "rating": 9
+      },
+      {
+        "category": "respect_house_rules",
+        "rating": 10
+      }
+    ],
+    "channel": "booking.com",
+    "guestName": "Tosin Adebayo",
+    "listingName": "La Catedral de Barcelona",
+    "submittedAt": "2025-09-29T00:00:00.000Z",
+    "isPublic": true
+  },
+  {
+    "id": "rev-1-2",
+    "propertyId": "prop-1",
+    "status": "published",
+    "type": "guest-to-host",
+    "rating": 8.5,
+    "publicReview": "Lovely villa but Wi-Fi could be stronger near the pool area.",
+    "reviewCategory": [
+      {
+        "category": "cleanliness",
+        "rating": 9
+      },
+      {
+        "category": "communication",
+        "rating": 8
+      },
+      {
+        "category": "respect_house_rules",
+        "rating": 9
+      }
+    ],
+    "channel": "airbnb",
+    "guestName": "Martha K.",
+    "listingName": "La Catedral de Barcelona",
+    "submittedAt": "2025-09-21T00:00:00.000Z",
+    "isPublic": true
+  },
+  {
+    "id": "rev-1-3",
+    "propertyId": "prop-1",
+    "status": "published",
+    "type": "guest-to-host",
+    "rating": 10,
+    "publicReview": "Best vacation spot ever! Host was wonderful.",
+    "reviewCategory": [
+      {
+        "category": "cleanliness",
+        "rating": 10
+      },
+      {
+        "category": "communication",
+        "rating": 10
+      },
+      {
+        "category": "respect_house_rules",
+        "rating": 10
+      }
+    ],
+    "channel": "airbnb",
+    "guestName": "Samuel Johnson",
+    "listingName": "La Catedral de Barcelona",
+    "submittedAt": "2025-08-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-2-1",
+    "propertyId": "prop-2",
+    "status": "published",
+    "type": "guest-to-host",
+    "rating": 8,
+    "publicReview": "Nice apartment, great location. A bit noisy at night though.",
+    "reviewCategory": [
+      {
+        "category": "cleanliness",
+        "rating": 8
+      },
+      {
+        "category": "communication",
+        "rating": 9
+      },
+      {
+        "category": "respect_house_rules",
+        "rating": 8
+      }
+    ],
+    "channel": "google",
+    "guestName": "Claire Dupont",
+    "listingName": "Cityscape Loft",
+    "submittedAt": "2025-09-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-2-2",
+    "propertyId": "prop-2",
+    "status": "published",
+    "type": "guest-to-host",
+    "rating": 7.5,
+    "publicReview": "Clean and bright, but could use better soundproofing.",
+    "reviewCategory": [
+      {
+        "category": "cleanliness",
+        "rating": 8
+      },
+      {
+        "category": "communication",
+        "rating": 7
+      },
+      {
+        "category": "respect_house_rules",
+        "rating": 7
+      }
+    ],
+    "channel": "direct",
+    "guestName": "Alex M.",
+    "listingName": "Cityscape Loft",
+    "submittedAt": "2025-09-14T00:00:00.000Z",
+    "isPublic": true
+  },
+  {
+    "id": "rev-2-3",
+    "propertyId": "prop-2",
+    "status": "published",
+    "type": "guest-to-host",
+    "rating": 9,
+    "publicReview": "Fantastic stay! The host was very responsive.",
+    "reviewCategory": [
+      {
+        "category": "cleanliness",
+        "rating": 9
+      },
+      {
+        "category": "communication",
+        "rating": 9
+      },
+      {
+        "category": "respect_house_rules",
+        "rating": 9
+      }
+    ],
+    "channel": "booking.com",
+    "guestName": "Paulo Silva",
+    "listingName": "Cityscape Loft",
+    "submittedAt": "2025-08-30T00:00:00.000Z"
+  },
+  {
+    "id": "rev-3-1",
+    "propertyId": "prop-3",
+    "status": "published",
+    "type": "guest-to-host",
+    "rating": 9,
+    "publicReview": "Peaceful location and very cozy interior. Great host!",
+    "reviewCategory": [
+      {
+        "category": "cleanliness",
+        "rating": 9
+      },
+      {
+        "category": "communication",
+        "rating": 10
+      },
+      {
+        "category": "respect_house_rules",
+        "rating": 9
+      }
+    ],
+    "channel": "direct",
+    "guestName": "Chika N.",
+    "listingName": "Mountain Retreat",
+    "submittedAt": "2025-09-02T00:00:00.000Z"
+  },
+  {
+    "id": "rev-3-2",
+    "propertyId": "prop-3",
+    "status": "unpublished",
+    "type": "guest-to-host",
+    "rating": 8.5,
+    "publicReview": "Lovely view, but water pressure was low in the shower.",
+    "reviewCategory": [
+      {
+        "category": "cleanliness",
+        "rating": 9
+      },
+      {
+        "category": "communication",
+        "rating": 8
+      },
+      {
+        "category": "respect_house_rules",
+        "rating": 9
+      }
+    ],
+    "channel": "airbnb",
+    "guestName": "Theo L.",
+    "listingName": "Mountain Retreat",
+    "submittedAt": "2025-08-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-3-3",
+    "propertyId": "prop-3",
+    "status": "published",
+    "type": "guest-to-host",
+    "rating": 9.8,
+    "publicReview": "Absolutely magical place — highly recommended!",
+    "reviewCategory": [
+      {
+        "category": "cleanliness",
+        "rating": 10
+      },
+      {
+        "category": "communication",
+        "rating": 10
+      },
+      {
+        "category": "respect_house_rules",
+        "rating": 9
+      }
+    ],
+    "channel": "booking.com",
+    "guestName": "Khadija F.",
+    "listingName": "Mountain Retreat",
+    "submittedAt": "2025-08-05T00:00:00.000Z"
+  },
+  {
+    "id": "rev-4-1",
+    "propertyId": "prop-4",
+    "status": "published",
+    "type": "guest-to-host",
+    "rating": 9.3,
+    "publicReview": "Perfect spot for a weekend getaway, great amenities.",
+    "reviewCategory": [
+      {
+        "category": "cleanliness",
+        "rating": 9
+      },
+      {
+        "category": "communication",
+        "rating": 9
+      },
+      {
+        "category": "respect_house_rules",
+        "rating": 10
+      }
+    ],
+    "channel": "direct",
+    "guestName": "Ahmed R.",
+    "listingName": "The Marina Apartment",
+    "submittedAt": "2025-09-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-4-2",
+    "propertyId": "prop-4",
+    "status": "unpublished",
+    "type": "guest-to-host",
+    "rating": 8.7,
+    "publicReview": "Good overall but minor maintenance needed in the kitchen.",
+    "reviewCategory": [
+      {
+        "category": "cleanliness",
+        "rating": 8
+      },
+      {
+        "category": "communication",
+        "rating": 9
+      },
+      {
+        "category": "respect_house_rules",
+        "rating": 9
+      }
+    ],
+    "channel": "airbnb",
+    "guestName": "Maria G.",
+    "listingName": "The Marina Apartment",
+    "submittedAt": "2025-09-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-4-3",
+    "propertyId": "prop-4",
+    "status": "published",
+    "type": "guest-to-host",
+    "rating": 10,
+    "publicReview": "Flawless experience! Clean, modern, and amazing view.",
+    "reviewCategory": [
+      {
+        "category": "cleanliness",
+        "rating": 10
+      },
+      {
+        "category": "communication",
+        "rating": 10
+      },
+      {
+        "category": "respect_house_rules",
+        "rating": 10
+      }
+    ],
+    "channel": "google",
+    "guestName": "Sophia P.",
+    "listingName": "The Marina Apartment",
+    "submittedAt": "2025-09-01T00:00:00.000Z"
+  }
+]

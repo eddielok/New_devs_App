@@ -1,0 +1,58 @@
+[
+  {
+    "id": "prop-1",
+    "name": "La Catedral de Barcelona",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+      "https://images.unsplash.com/photo-1600585154204-1d9b1d1f6e7e",
+      "https://images.unsplash.com/photo-1600585154397-37a1e4f9b5e9"
+    ],
+    "location": "Lagos, Nigeria",
+    "beds": 3,
+    "size": 180,
+    "description":
+      "A luxurious 3-bedroom villa with a private pool and ocean view, perfect for relaxing getaways."
+  },
+  {
+    "id": "prop-2",
+    "name": "Cityscape Loft",
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+      "https://images.unsplash.com/photo-1600607687920-4ceef08d8b0a",
+      "https://images.unsplash.com/photo-1550565098-203a301aaeb7"
+    ],
+    "location": "Paris, France",
+    "beds": 2,
+    "size": 95,
+    "description":
+      "A modern loft apartment located in the heart of the city with stunning skyline views."
+  },
+  {
+    "id": "prop-3",
+    "name": "Mountain Retreat",
+    "images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be",
+      "https://images.unsplash.com/photo-1600585153971-32c9b1cf3c3c",
+      "https://images.unsplash.com/photo-1598928506311-3e0a1e7bbf5b"
+    ],
+    "location": "Cape Town, South Africa",
+    "beds": 4,
+    "size": 220,
+    "description":
+      "A cozy cabin-style retreat surrounded by nature, offering peace and beautiful mountain views."
+  },
+  {
+    "id": "prop-4",
+    "name": "The Marina Apartment",
+    "images": [
+      "https://storage.googleapis.com/xxug-eoua-82rr.f2.xano.io/vault/MMQnrnaT/dmHBzs6RYMCBHfvVjDgr5Bx6brM/Y00QsA../zA_D8Y44hdf_V7gBBKilxZ013wjrBL1SesqkL62C45w.jpeg",
+      "https://images.unsplash.com/photo-1615874959474-d609e80c2f59",
+      "https://images.unsplash.com/photo-1613977257361-9f54b18e2181"
+    ],
+    "location": "Dubai Marina, UAE",
+    "beds": 2,
+    "size": 140,
+    "description":
+      "Stylish apartment with panoramic views of Dubai Marina, close to dining, beaches, and nightlife."
+  }
+]

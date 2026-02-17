@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Jokker;
+  src: url("https://cdn.prod.website-files.com/6423f2537511f238ee7a8047/6423fe9503f443750c50a73a_Jokker-Medium.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: Jokker;
+  src: url("https://cdn.prod.website-files.com/6423f2537511f238ee7a8047/6423fe959771b3ea43b0a84a_Jokker-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Jokker;
+  src: url("https://cdn.prod.website-files.com/6423f2537511f238ee7a8047/6423fe9524c4cf03954f46e4_Jokker-Semibold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  --background: #fbfaf9;
+  --foreground: #171717;
+  --primary: #323927;
+  --secondary: #dbfe74;
+  --font-sans: "Jokker"
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --font-sans: var(--font-sans);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
